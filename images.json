@@ -1,0 +1,30 @@
+[
+  {
+    "name": "skincare1.jpg",
+    "url": "/images/skincare1.png"
+  },
+  {
+    "name": "manicure1.jpg",
+    "url": "/images/manicure1.png"
+  },
+  {
+    "name": "makeup1.jpg",
+    "url": "/images/makeup1.png"
+  },
+  {
+    "name": "salon1.jpg",
+    "url": "/images/salon1.png"
+  },
+  {
+    "name": "hair1.jpg",
+    "url": "/images/hair1.png"
+  },
+  {
+    "name": "spa1.jpg",
+    "url": "/images/spa1.png"
+  },
+  {
+    "name": "makeup2.jpg",
+    "url": "/images/makeup2.png"
+  }
+]
